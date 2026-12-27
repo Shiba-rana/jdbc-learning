@@ -12,9 +12,17 @@ public class Main {
         String password = "shiba2004";
 
         try (Connection connect = DriverManager.getConnection(url, user, password)) {
-            // insert
-            Insert insert = new Insert();
-            insert.insertStudents(connect);
+            // Insert
+//            Insert insert = new Insert();
+//            insert.insertStudents(connect);
+
+            // Update
+//            Update update = new Update();
+//            update.updateStudents(connect);
+
+            // Delete
+            Delete delete = new Delete();
+            delete.deleteStudents(connect);
 
             // Retrieve
 //            Retrieve retrieve = new Retrieve();
