@@ -24,31 +24,34 @@ public class Main {
 //        String sql = " update studentInfo set s_age = 23 where id = 2";
 
         // RETRIEVE DATA
-        String sql = "select * from studentInfo";
+//        String sql = "select * from studentInfo";
+
+        // DELETE DATA
+        String sql = "delete from studentInfo where id = 2";
 
 //        int rowAffected = statement.executeUpdate(sql);
 
-        ResultSet rs = statement.executeQuery(sql);
+        int rowAffected = statement.executeUpdate(sql);
 
         // process the result
-        while(rs.next()) {
-            System.out.println(
-                    "\nId: " + rs.getInt(1) + " " +
-                            "\nS_Name: " + rs.getString(2) + ", " +
-                            "S_Age: " + rs.getInt(3) + ", " +
-                            "S_City: " + rs.getString(4)
-            );
-        }
-
-        // process the query
-//        if(rowAffected == 0) {
-//            System.out.println("Insert failed");
-//        } else {
-//            System.out.println("Insert successful");
+//        while(rs.next()) {
+//            System.out.println(
+//                    "\nId: " + rs.getInt(1) + " " +
+//                            "\nS_Name: " + rs.getString(2) + ", " +
+//                            "S_Age: " + rs.getInt(3) + ", " +
+//                            "S_City: " + rs.getString(4)
+//            );
 //        }
 
+        // process the query
+        if(rowAffected == 0) {
+            System.out.println("Insert failed");
+        } else {
+            System.out.println("Insert successful");
+        }
+
         // close the resources
-        rs.close();
+//        rs.close();
         statement.close();
         connect.close();
     }
