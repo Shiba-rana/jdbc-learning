@@ -16,7 +16,13 @@ public class Main {
         Statement statement = connect.createStatement();
 
         // execute query
-        String sql = "insert into studentInfo (id, s_name, s_age, s_city) values (2, 'SR', 22, 'Odisha')";
+
+        // INSERT QUERY
+//        String sql = "insert into studentInfo (id, s_name, s_age, s_city) values (2, 'SR', 22, 'Odisha')";
+
+        // UPDATE QUERY
+        String sql = " update studentInfo set s_age = 23 where id = 2";
+
         int rowAffected = statement.executeUpdate(sql);
 
         // process the query
