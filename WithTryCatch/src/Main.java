@@ -21,6 +21,8 @@ public class Main {
             } else {
                 System.out.println("Rows affected: " + rowAffected);
             }
+            statement.close();
+            connection.close();
         }
         catch (Exception e) {
             e.printStackTrace();
