@@ -13,12 +13,12 @@ public class Main {
 
         try (Connection connect = DriverManager.getConnection(url, user, password)) {
             // Insert
-//            Insert insert = new Insert();
-//            insert.insertStudents(connect);
+            Insert insert = new Insert();
+            insert.insertStudents(connect);
 
             // Update
-            Update update = new Update();
-            update.updateStudents(connect);
+//            Update update = new Update();
+//            update.updateStudents(connect);
 
             // Delete
 //            Delete delete = new Delete();
